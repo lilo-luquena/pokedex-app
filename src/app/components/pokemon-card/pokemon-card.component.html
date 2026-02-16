@@ -1,0 +1,22 @@
+<div class="card" *ngIf="pokemon">
+  <div class="id">#{{ pokemon.id }}</div>
+
+  <img class="img" [src]="pokemon.imageUrl" [alt]="pokemon.name" />
+
+  <h2 class="name">{{ pokemon.name }}</h2>
+
+  <div class="types">
+    <span class="type" *ngFor="let t of pokemon.types">{{ t }}</span>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="label">HEIGHT</div>
+      <div class="value">{{ pokemon.heightMeters }} m</div>
+    </div>
+    <div class="stat">
+      <div class="label">WEIGHT</div>
+      <div class="value">{{ pokemon.weightKg }} kg</div>
+    </div>
+  </div>
+</div>

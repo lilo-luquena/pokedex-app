@@ -1,0 +1,28 @@
+<div class="container">
+  <h1>⚡ Pokemon Search</h1>
+
+  <div class="tabs">
+    <button
+      class="tab"
+      [class.active]="activeTab === 'search'"
+      (click)="activeTab = 'search'"
+      type="button"
+    >
+      Search
+    </button>
+
+    <button
+      class="tab"
+      [class.active]="activeTab === 'random'"
+      (click)="activeTab = 'random'"
+      type="button"
+    >
+      Random
+    </button>
+  </div>
+
+  <div class="content">
+    <app-search *ngIf="activeTab === 'search'"></app-search>
+    <app-random *ngIf="activeTab === 'random'"></app-random>
+  </div>
+</div>

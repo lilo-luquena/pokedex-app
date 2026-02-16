@@ -1,0 +1,12 @@
+<div class="panel">
+  <div class="center">
+    <button class="btn" (click)="loadRandom()" type="button">Get Random Pokemon</button>
+  </div>
+
+  <div class="center" *ngIf="loading">Carregando...</div>
+  <div class="center error" *ngIf="errorMsg">{{ errorMsg }}</div>
+
+  <div class="center" *ngIf="pokemon">
+    <app-pokemon-card [pokemon]="pokemon"></app-pokemon-card>
+  </div>
+</div>

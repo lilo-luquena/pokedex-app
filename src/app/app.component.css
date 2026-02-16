@@ -1,0 +1,29 @@
+.container {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 16px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab {
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 800;
+  border-bottom: 3px solid transparent;
+}
+
+.tab.active {
+  border-bottom-color: #e91e63;
+}
+
+.content {
+  padding-top: 14px;
+}
